@@ -33,6 +33,7 @@ func RenderDocument(markdown string, targetWidth int, theme string, cond *runewi
 
 	renderer, err := glamour.NewTermRenderer(
 		styleOpt,
+		glamour.WithPreservedNewLines(),
 		glamour.WithWordWrap(targetWidth),
 	)
 	if err != nil {
